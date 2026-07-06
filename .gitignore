@@ -1,0 +1,12 @@
+# Mac OS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# If you ever use Node modules
+node_modules/
