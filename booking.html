@@ -3,7 +3,48 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Booking Info - Fingerspitz Studio</title>
+    <title>Booking Info – Fingerspitz Studio | Tattoo Appointment</title>
+    <meta
+      name="description"
+      content="Book your tattoo appointment at Fingerspitz Studio in Turnhout. Flash pieces and custom designs available. Secure your spot today."
+    />
+    <meta
+      name="keywords"
+      content="booking, tattoo appointment, flash booking, custom tattoo, Turnhout, Belgium"
+    />
+    <link
+      rel="canonical"
+      href="https://fingerspitzstudio.netlify.app/booking.html"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Booking Info – Fingerspitz Studio" />
+    <meta
+      property="og:description"
+      content="Book your tattoo appointment – flash or custom. Secure your spot today."
+    />
+    <meta
+      property="og:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+    <meta
+      property="og:url"
+      content="https://fingerspitzstudio.netlify.app/booking.html"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Booking Info – Fingerspitz Studio" />
+    <meta
+      name="twitter:description"
+      content="Book your tattoo appointment – flash or custom."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+
     <link rel="icon" href="img/sterFavicon.png" />
     <script
       src="https://kit.fontawesome.com/01e94734bc.js"
@@ -18,19 +59,46 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Structured Data (WebPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Booking Info",
+        "description": "Book your tattoo appointment at Fingerspitz Studio.",
+        "url": "https://fingerspitzstudio.netlify.app/booking.html",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Fingerspitz Studio",
+          "url": "https://fingerspitzstudio.netlify.app/"
+        }
+      }
+    </script>
   </head>
   <body>
     <!-- ===== NAVBAR ===== -->
-    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <nav
+      class="navbar navbar-expand-lg navbar-custom sticky-top"
+      aria-label="Main navigation"
+    >
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img src="img/logo.png" alt="Fingerspitz" width="44" height="44" />
+          <img
+            src="img/logo.png"
+            alt="Fingerspitz Studio logo"
+            width="44"
+            height="44"
+          />
         </a>
         <button
           class="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -43,7 +111,9 @@
               <a class="nav-link" href="flash.html">✽ Flash</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="booking.html">✽ Booking</a>
+              <a class="nav-link active" aria-current="page" href="booking.html"
+                >✽ Booking</a
+              >
             </li>
             <li class="nav-item">
               <a class="nav-link" href="tatPrep.html">✽ Aftercare</a>
@@ -58,9 +128,9 @@
 
     <!-- ===== MAIN CONTENT ===== -->
     <main class="container py-4 flex-grow-1">
-      <div class="row justify-content-center">
+      <section class="row justify-content-center">
         <div class="col-12 col-lg-8">
-          <h2 class="display-2 text-center mb-4">Booking Info</h2>
+          <h1 class="display-2 text-center mb-4">Booking Info</h1>
           <div class="content-card">
             <p>I'm happy you're interested in my tattoo work ♡✦</p>
             <p>
@@ -108,6 +178,7 @@
                       font-size: 0.6rem;
                       vertical-align: middle;
                     "
+                    aria-hidden="true"
                   ></i>
                   Flash pieces: <span class="fw-bold">50€</span>
                 </li>
@@ -119,6 +190,7 @@
                       font-size: 0.6rem;
                       vertical-align: middle;
                     "
+                    aria-hidden="true"
                   ></i>
                   Custom designs: <span class="fw-bold">100€</span>
                 </li>
@@ -127,7 +199,7 @@
             <a href="faq.html" class="btn-primary-custom">FAQ's</a>
           </div>
         </div>
-      </div>
+      </section>
     </main>
 
     <!-- ===== FOOTER ===== -->
@@ -135,10 +207,16 @@
       <div class="container text-center">
         <p class="mb-1">&copy; Fingerspitz Studio.</p>
         <div>
-          <a href="https://www.tiktok.com/@fingerspitzstudio" target="_blank"
+          <a
+            href="https://www.tiktok.com/@fingerspitzstudio"
+            target="_blank"
+            aria-label="TikTok"
             ><i class="fab fa-tiktok"></i
           ></a>
-          <a href="https://www.instagram.com/fingerspitzstudio/" target="_blank"
+          <a
+            href="https://www.instagram.com/fingerspitzstudio/"
+            target="_blank"
+            aria-label="Instagram"
             ><i class="fab fa-instagram"></i
           ></a>
         </div>

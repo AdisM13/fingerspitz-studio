@@ -3,7 +3,48 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Fingerspitz Studio</title>
+    <title>Fingerspitz Studio | Tattoo & Ceramics in Turnhout</title>
+    <meta
+      name="description"
+      content="Fingerspitz Studio – unique tattoos and handmade ceramics in Turnhout, Belgium. Book your custom design or flash piece today."
+    />
+    <meta
+      name="keywords"
+      content="tattoo, ceramics, flash, custom tattoo, Turnhout, Belgium, hand-poked, studio"
+    />
+    <link rel="canonical" href="https://fingerspitzstudio.netlify.app/" />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Fingerspitz Studio – Tattoo & Ceramics"
+    />
+    <meta
+      property="og:description"
+      content="Unique tattoos and handmade ceramics in Turnhout, Belgium. Book your custom design or flash piece."
+    />
+    <meta
+      property="og:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+    <meta property="og:url" content="https://fingerspitzstudio.netlify.app/" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Fingerspitz Studio – Tattoo & Ceramics"
+    />
+    <meta
+      name="twitter:description"
+      content="Unique tattoos and handmade ceramics in Turnhout, Belgium."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+
     <link rel="icon" href="img/sterFavicon.png" />
     <script
       src="https://kit.fontawesome.com/01e94734bc.js"
@@ -18,26 +59,65 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Structured Data (LocalBusiness) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TattooParlor",
+        "name": "Fingerspitz Studio",
+        "image": "https://fingerspitzstudio.netlify.app/img/logo.png",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Turnhout",
+          "addressRegion": "Antwerp",
+          "addressCountry": "BE"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.323,
+          "longitude": 4.948
+        },
+        "url": "https://fingerspitzstudio.netlify.app",
+        "telephone": "+32 123 456 789",
+        "priceRange": "€€",
+        "openingHours": "Mo-Fr 10:00-18:00",
+        "description": "Tattoo studio and ceramics workshop in Turnhout, Belgium. Hand-poked and machine tattoos, custom designs, and unique flash pieces."
+      }
+    </script>
   </head>
   <body>
     <!-- ===== NAVBAR ===== -->
-    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <nav
+      class="navbar navbar-expand-lg navbar-custom sticky-top"
+      aria-label="Main navigation"
+    >
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img src="img/logo.png" alt="Fingerspitz" width="44" height="44" />
+          <img
+            src="img/logo.png"
+            alt="Fingerspitz Studio logo"
+            width="44"
+            height="44"
+          />
         </a>
         <button
           class="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navMenu">
           <ul class="navbar-nav mx-auto gap-1">
             <li class="nav-item">
-              <a class="nav-link active" href="index.html">✽ Home</a>
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >✽ Home</a
+              >
             </li>
             <li class="nav-item">
               <a class="nav-link" href="flash.html">✽ Flash</a>
@@ -58,7 +138,7 @@
 
     <!-- ===== MAIN CONTENT ===== -->
     <main class="container py-4 flex-grow-1">
-      <div
+      <section
         class="row min-vh-50 align-items-center justify-content-center text-center py-5"
       >
         <div class="col-12 col-lg-8">
@@ -73,33 +153,53 @@
           <div class="mt-5">
             <p class="text-secondary small">
               <i class="fas fa-map-pin me-1"></i> Turnhout, BE &nbsp;·&nbsp;
-              <i class="fab fa-instagram me-1"></i> @fingerspitzstudio
+              <i class="fab fa-instagram me-1"></i>
+              <a
+                href="https://www.instagram.com/fingerspitzstudio/"
+                target="_blank"
+                class="text-secondary text-decoration-none"
+                >@fingerspitzstudio</a
+              >
             </p>
           </div>
         </div>
-      </div>
+      </section>
+
       <hr class="border-soft opacity-25 my-4" />
-      <div class="row text-center g-4 py-3">
+
+      <section class="row text-center g-4 py-3">
         <div class="col-md-4">
-          <i class="fas fa-paint-brush fs-1" style="color: var(--primary)"></i>
-          <h5 class="mt-2">Custom Tattoos</h5>
+          <i
+            class="fas fa-paint-brush fs-1"
+            style="color: var(--primary)"
+            aria-hidden="true"
+          ></i>
+          <h2 class="h5 mt-2">Custom Tattoos</h2>
           <p class="small text-secondary">
             unique designs · hand-poked &amp; machine
           </p>
         </div>
         <div class="col-md-4">
-          <i class="fas fa-mug-hot fs-1" style="color: var(--primary)"></i>
-          <h5 class="mt-2">Ceramics</h5>
+          <i
+            class="fas fa-mug-hot fs-1"
+            style="color: var(--primary)"
+            aria-hidden="true"
+          ></i>
+          <h2 class="h5 mt-2">Ceramics</h2>
           <p class="small text-secondary">handmade mugs, vases &amp; more</p>
         </div>
         <div class="col-md-4">
-          <i class="fas fa-heart fs-1" style="color: var(--primary)"></i>
-          <h5 class="mt-2">Private Studio</h5>
+          <i
+            class="fas fa-heart fs-1"
+            style="color: var(--primary)"
+            aria-hidden="true"
+          ></i>
+          <h2 class="h5 mt-2">Private Studio</h2>
           <p class="small text-secondary">
             @easymonday.studio · cozy &amp; clean
           </p>
         </div>
-      </div>
+      </section>
     </main>
 
     <!-- ===== FOOTER ===== -->
@@ -107,10 +207,16 @@
       <div class="container text-center">
         <p class="mb-1">&copy; Fingerspitz Studio.</p>
         <div>
-          <a href="https://www.tiktok.com/@fingerspitzstudio" target="_blank"
+          <a
+            href="https://www.tiktok.com/@fingerspitzstudio"
+            target="_blank"
+            aria-label="TikTok"
             ><i class="fab fa-tiktok"></i
           ></a>
-          <a href="https://www.instagram.com/fingerspitzstudio/" target="_blank"
+          <a
+            href="https://www.instagram.com/fingerspitzstudio/"
+            target="_blank"
+            aria-label="Instagram"
             ><i class="fab fa-instagram"></i
           ></a>
         </div>

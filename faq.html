@@ -3,7 +3,48 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>FAQ - Fingerspitz Studio</title>
+    <title>FAQ – Fingerspitz Studio | Tattoo & Ceramics Questions</title>
+    <meta
+      name="description"
+      content="Frequently asked questions about Fingerspitz Studio – location, appointments, aftercare, and more."
+    />
+    <meta
+      name="keywords"
+      content="faq, questions, tattoo studio, Turnhout, aftercare, appointment, merch"
+    />
+    <link
+      rel="canonical"
+      href="https://fingerspitzstudio.netlify.app/faq.html"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="FAQ – Fingerspitz Studio" />
+    <meta
+      property="og:description"
+      content="Answers to common questions about Fingerspitz Studio."
+    />
+    <meta
+      property="og:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+    <meta
+      property="og:url"
+      content="https://fingerspitzstudio.netlify.app/faq.html"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FAQ – Fingerspitz Studio" />
+    <meta
+      name="twitter:description"
+      content="Answers to common questions about Fingerspitz Studio."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+
     <link rel="icon" href="img/sterFavicon.png" />
     <script
       src="https://kit.fontawesome.com/01e94734bc.js"
@@ -18,19 +59,88 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Structured Data (FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where is your studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I'm based in Turnhout, Belgium, and I work from the lovely private studio, EasyMonday Studio. We also have a little merchandise shop here!"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I visit just for the merch/prints?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely! Since we're not in the studio every day, please just contact me beforehand to let me know when you'd like to stop by."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I follow your tattoo work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can follow all my tattoo adventures on Instagram and TikTok! I post silly stuff I hope you'll enjoy!"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I bring someone to my appointment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you may bring one person to accompany you. Please just let me know in advance, as a larger group can be a bit too distracting in the shared studio space. If needed due to personal reasons you may bring two people, but please let me know beforehand so we can give each of you a pleasant experience."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I bring you gifts or snacks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely. That would honestly make my day (and possibly make me cry a little). ✦"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Any pre-tattoo or aftercare tips?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Please, please read through my information page for proper preparation and aftercare before your appointment. They're available in both English and Dutch to make sure everything is clear. After your appointment, the files will be sent to you by mail. Thank you so much for your interest. I can't wait to create something special with you! ✿"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <!-- ===== NAVBAR ===== -->
-    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <nav
+      class="navbar navbar-expand-lg navbar-custom sticky-top"
+      aria-label="Main navigation"
+    >
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img src="img/logo.png" alt="Fingerspitz" width="44" height="44" />
+          <img
+            src="img/logo.png"
+            alt="Fingerspitz Studio logo"
+            width="44"
+            height="44"
+          />
         </a>
         <button
           class="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -49,7 +159,9 @@
               <a class="nav-link" href="tatPrep.html">✽ Aftercare</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="faq.html">✽ FAQ</a>
+              <a class="nav-link active" aria-current="page" href="faq.html"
+                >✽ FAQ</a
+              >
             </li>
           </ul>
         </div>
@@ -58,9 +170,9 @@
 
     <!-- ===== MAIN CONTENT ===== -->
     <main class="container py-4 flex-grow-1">
-      <div class="row justify-content-center">
+      <section class="row justify-content-center">
         <div class="col-12 col-lg-8">
-          <h2 class="display-2 text-center mb-4">Frequently Asked Questions</h2>
+          <h1 class="display-2 text-center mb-4">Frequently Asked Questions</h1>
 
           <div class="accordion accordion-custom" id="faqAccordion">
             <div class="accordion-item">
@@ -230,10 +342,10 @@
           </div>
 
           <div class="text-center mt-4">
-            <img src="img/sprites.png" alt="sprites" width="100%" />
+            <img src="img/sprites.png" alt="Decorative sprites" width="100%" />
           </div>
         </div>
-      </div>
+      </section>
     </main>
 
     <!-- ===== FOOTER ===== -->
@@ -241,10 +353,16 @@
       <div class="container text-center">
         <p class="mb-1">&copy; Fingerspitz Studio.</p>
         <div>
-          <a href="https://www.tiktok.com/@fingerspitzstudio" target="_blank"
+          <a
+            href="https://www.tiktok.com/@fingerspitzstudio"
+            target="_blank"
+            aria-label="TikTok"
             ><i class="fab fa-tiktok"></i
           ></a>
-          <a href="https://www.instagram.com/fingerspitzstudio/" target="_blank"
+          <a
+            href="https://www.instagram.com/fingerspitzstudio/"
+            target="_blank"
+            aria-label="Instagram"
             ><i class="fab fa-instagram"></i
           ></a>
         </div>

@@ -3,7 +3,48 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Aftercare - Fingerspitz Studio</title>
+    <title>Aftercare – Fingerspitz Studio | Tattoo Preparation Guide</title>
+    <meta
+      name="description"
+      content="Essential tattoo preparation and aftercare instructions from Fingerspitz Studio. Download the PDF guide for a perfect heal."
+    />
+    <meta
+      name="keywords"
+      content="tattoo aftercare, preparation, healing, tattoo care, instructions, PDF"
+    />
+    <link
+      rel="canonical"
+      href="https://fingerspitzstudio.netlify.app/tatPrep.html"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Aftercare – Fingerspitz Studio" />
+    <meta
+      property="og:description"
+      content="Essential tattoo preparation and aftercare instructions."
+    />
+    <meta
+      property="og:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+    <meta
+      property="og:url"
+      content="https://fingerspitzstudio.netlify.app/tatPrep.html"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aftercare – Fingerspitz Studio" />
+    <meta
+      name="twitter:description"
+      content="Essential tattoo preparation and aftercare instructions."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+
     <link rel="icon" href="img/sterFavicon.png" />
     <script
       src="https://kit.fontawesome.com/01e94734bc.js"
@@ -18,19 +59,46 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Structured Data (WebPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Tattoo Preparation & Aftercare",
+        "description": "Essential instructions for tattoo preparation and aftercare.",
+        "url": "https://fingerspitzstudio.netlify.app/tatPrep.html",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Fingerspitz Studio",
+          "url": "https://fingerspitzstudio.netlify.app/"
+        }
+      }
+    </script>
   </head>
   <body>
     <!-- ===== NAVBAR ===== -->
-    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <nav
+      class="navbar navbar-expand-lg navbar-custom sticky-top"
+      aria-label="Main navigation"
+    >
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img src="img/logo.png" alt="Fingerspitz" width="44" height="44" />
+          <img
+            src="img/logo.png"
+            alt="Fingerspitz Studio logo"
+            width="44"
+            height="44"
+          />
         </a>
         <button
           class="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -46,7 +114,9 @@
               <a class="nav-link" href="booking.html">✽ Booking</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="tatPrep.html">✽ Aftercare</a>
+              <a class="nav-link active" aria-current="page" href="tatPrep.html"
+                >✽ Aftercare</a
+              >
             </li>
             <li class="nav-item">
               <a class="nav-link" href="faq.html">✽ FAQ</a>
@@ -58,11 +128,11 @@
 
     <!-- ===== MAIN CONTENT ===== -->
     <main class="container py-4 flex-grow-1">
-      <div class="row justify-content-center">
+      <section class="row justify-content-center">
         <div class="col-12 col-lg-8">
-          <h2 class="display-2 text-center mb-4">
+          <h1 class="display-2 text-center mb-4">
             Tattoo Preparation &amp; Aftercare
-          </h2>
+          </h1>
           <div class="content-card">
             <p>
               For the best results, please follow the simple preparation and
@@ -81,7 +151,7 @@
               <img
                 src="img/Aftercare_Instructions-1.png"
                 class="img-fluid rounded-4"
-                alt="Aftercare guide"
+                alt="Aftercare guide – page 1"
                 style="max-width: 100%; border: 1px solid var(--soft-border)"
               />
             </div>
@@ -89,21 +159,21 @@
               <img
                 src="img/Aftercare_Instructions-2.png"
                 class="img-fluid rounded-4"
-                alt="Aftercare guide"
+                alt="Aftercare guide – page 2"
                 style="max-width: 100%; border: 1px solid var(--soft-border)"
               />
             </div>
             <div class="mt-3 text-center">
               <img
                 src="img/sprites.png"
-                alt="sprites"
+                alt="Decorative sprites"
                 class="mt-2"
                 width="100%"
               />
             </div>
           </div>
         </div>
-      </div>
+      </section>
     </main>
 
     <!-- ===== FOOTER ===== -->
@@ -111,10 +181,16 @@
       <div class="container text-center">
         <p class="mb-1">&copy; Fingerspitz Studio.</p>
         <div>
-          <a href="https://www.tiktok.com/@fingerspitzstudio" target="_blank"
+          <a
+            href="https://www.tiktok.com/@fingerspitzstudio"
+            target="_blank"
+            aria-label="TikTok"
             ><i class="fab fa-tiktok"></i
           ></a>
-          <a href="https://www.instagram.com/fingerspitzstudio/" target="_blank"
+          <a
+            href="https://www.instagram.com/fingerspitzstudio/"
+            target="_blank"
+            aria-label="Instagram"
             ><i class="fab fa-instagram"></i
           ></a>
         </div>

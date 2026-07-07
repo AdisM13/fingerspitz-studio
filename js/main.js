@@ -7,6 +7,7 @@ async function loadFlashData() {
     if (!response.ok) throw new Error('Failed to fetch flash data');
     flashData = await response.json();
     renderFlashGrid();
+    injectProductSchema(flashData); // inject structured data
   } catch (error) {
     console.error('Error loading flash data:', error);
   }
@@ -28,6 +29,47 @@ function renderFlashGrid() {
     div.addEventListener('click', () => openModal(flash.id));
     grid.appendChild(div);
   });
+}
+
+// ===== INJECT STRUCTURED DATA FOR FLASH PRODUCTS =====
+function injectProductSchema(flashData) {
+  if (!flashData || flashData.length === 0) return;
+
+  const baseUrl = 'https://fingerspitzstudio.netlify.app';
+
+  const itemList = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: flashData.map((flash, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      item: {
+        '@type': 'Product',
+        name: flash.name || 'Flash design',
+        description: flash.desc || 'Unique flash tattoo design',
+        image: flash.image
+          ? baseUrl + '/' + flash.image.replace(/^\/+/, '')
+          : '',
+        offers: {
+          '@type': 'Offer',
+          price: flash.price || '50',
+          priceCurrency: 'EUR',
+          availability: 'https://schema.org/InStock',
+          url: baseUrl + '/flash.html',
+        },
+      },
+    })),
+  };
+
+  // Remove any existing schema script for this collection
+  const oldScript = document.getElementById('flashProductSchema');
+  if (oldScript) oldScript.remove();
+
+  const script = document.createElement('script');
+  script.id = 'flashProductSchema';
+  script.type = 'application/ld+json';
+  script.textContent = JSON.stringify(itemList);
+  document.head.appendChild(script);
 }
 
 // ===== MODAL =====

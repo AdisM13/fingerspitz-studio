@@ -3,7 +3,51 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Flash Collection - Fingerspitz Studio</title>
+    <title>Flash Collection – Unique Tattoo Designs | Fingerspitz Studio</title>
+    <meta
+      name="description"
+      content="Explore one‑of‑a‑kind flash tattoo designs by Fingerspitz Studio. Each piece is sold once – book your favourite today."
+    />
+    <meta
+      name="keywords"
+      content="flash tattoo, unique tattoo, one-of-a-kind, tattoo design, Turnhout, flash collection"
+    />
+    <link
+      rel="canonical"
+      href="https://fingerspitzstudio.netlify.app/flash.html"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Flash Collection – Fingerspitz Studio" />
+    <meta
+      property="og:description"
+      content="Unique flash tattoo designs – each one sold once."
+    />
+    <meta
+      property="og:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+    <meta
+      property="og:url"
+      content="https://fingerspitzstudio.netlify.app/flash.html"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Flash Collection – Fingerspitz Studio"
+    />
+    <meta
+      name="twitter:description"
+      content="Unique flash tattoo designs – each one sold once."
+    />
+    <meta
+      name="twitter:image"
+      content="https://fingerspitzstudio.netlify.app/img/og-image.jpg"
+    />
+
     <link rel="icon" href="img/sterFavicon.png" />
     <script
       src="https://kit.fontawesome.com/01e94734bc.js"
@@ -21,16 +65,27 @@
   </head>
   <body>
     <!-- ===== NAVBAR ===== -->
-    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <nav
+      class="navbar navbar-expand-lg navbar-custom sticky-top"
+      aria-label="Main navigation"
+    >
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <img src="img/logo.png" alt="Fingerspitz" width="44" height="44" />
+          <img
+            src="img/logo.png"
+            alt="Fingerspitz Studio logo"
+            width="44"
+            height="44"
+          />
         </a>
         <button
           class="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -40,7 +95,9 @@
               <a class="nav-link" href="index.html">✽ Home</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="flash.html">✽ Flash</a>
+              <a class="nav-link active" aria-current="page" href="flash.html"
+                >✽ Flash</a
+              >
             </li>
             <li class="nav-item">
               <a class="nav-link" href="booking.html">✽ Booking</a>
@@ -58,22 +115,23 @@
 
     <!-- ===== MAIN CONTENT ===== -->
     <main class="container py-4 flex-grow-1">
-      <div class="text-center mb-4">
-        <h2 class="display-2">Flash Collection</h2>
+      <section class="text-center mb-4">
+        <h1 class="display-2">Flash Collection</h1>
         <p class="text-secondary">one-of-a-kind designs · each sold once</p>
         <p class="text-secondary small">
-          <i class="fas fa-hand-pointer me-1"></i> Click any design to zoom in
+          <i class="fas fa-hand-pointer me-1" aria-hidden="true"></i> Click any
+          design to zoom in
         </p>
-      </div>
+      </section>
 
-      <div class="flash-grid" id="flashGrid">
+      <div class="flash-grid" id="flashGrid" aria-label="Flash design gallery">
         <!-- Flash items rendered by JavaScript -->
       </div>
 
       <div class="text-center mt-5">
         <p class="text-secondary">
-          <i class="fas fa-info-circle me-1"></i> Flash designs are unique ·
-          deposit 50€ / custom 100€
+          <i class="fas fa-info-circle me-1" aria-hidden="true"></i> Flash
+          designs are unique · deposit 50€ / custom 100€
         </p>
         <a
           href="https://form.jotform.com/252884802372058?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnM0vdBG-5RTkrt2NCYLZTtgYv5UM74zC8k-DQCcCySRy0aXOMDLZF69YrnBY_aem_wKMD73b94GF8pleIRB8wmw"
@@ -85,23 +143,51 @@
     </main>
 
     <!-- ===== FLASH MODAL ===== -->
-    <div class="flash-modal" id="flashModal">
+    <div
+      class="flash-modal"
+      id="flashModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalImage"
+    >
       <div class="flash-modal-content">
-        <button class="modal-close" id="modalClose">&times;</button>
+        <button class="modal-close" id="modalClose" aria-label="Close modal">
+          &times;
+        </button>
         <div class="modal-image-wrapper" id="modalImageWrapper">
-          <img id="modalImage" src="" alt="Flash design" />
+          <img id="modalImage" src="" alt="Flash design enlarged" />
         </div>
         <div class="modal-controls">
-          <button class="zoom-btn" id="zoomInBtn" title="Zoom in">➕</button>
-          <button class="zoom-btn" id="zoomOutBtn" title="Zoom out">➖</button>
-          <button class="zoom-btn" id="zoomResetBtn" title="Reset zoom">
+          <button
+            class="zoom-btn"
+            id="zoomInBtn"
+            title="Zoom in"
+            aria-label="Zoom in"
+          >
+            ➕
+          </button>
+          <button
+            class="zoom-btn"
+            id="zoomOutBtn"
+            title="Zoom out"
+            aria-label="Zoom out"
+          >
+            ➖
+          </button>
+          <button
+            class="zoom-btn"
+            id="zoomResetBtn"
+            title="Reset zoom"
+            aria-label="Reset zoom"
+          >
             ⟲
           </button>
-          <span id="zoomLevel" class="zoom-level">100%</span>
+          <span id="zoomLevel" class="zoom-level" aria-live="polite">100%</span>
         </div>
         <a
           href="https://form.jotform.com/252884802372058?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnM0vdBG-5RTkrt2NCYLZTtgYv5UM74zC8k-DQCcCySRy0aXOMDLZF69YrnBY_aem_wKMD73b94GF8pleIRB8wmw"
           class="btn-primary-custom modal-book-btn"
+          target="_blank"
           >Book this design</a
         >
       </div>
@@ -112,10 +198,16 @@
       <div class="container text-center">
         <p class="mb-1">&copy; Fingerspitz Studio.</p>
         <div>
-          <a href="https://www.tiktok.com/@fingerspitzstudio" target="_blank"
+          <a
+            href="https://www.tiktok.com/@fingerspitzstudio"
+            target="_blank"
+            aria-label="TikTok"
             ><i class="fab fa-tiktok"></i
           ></a>
-          <a href="https://www.instagram.com/fingerspitzstudio/" target="_blank"
+          <a
+            href="https://www.instagram.com/fingerspitzstudio/"
+            target="_blank"
+            aria-label="Instagram"
             ><i class="fab fa-instagram"></i
           ></a>
         </div>
