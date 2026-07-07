@@ -380,6 +380,27 @@ h3,
   justify-content: center;
 }
 
+/* Instagram Feed (Fouita) */
+#ftetwxcja .ft-instagram-slide {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+#ftetwxcja .ft-instagram-slide img {
+  transition: transform 0.3s ease;
+}
+
+#ftetwxcja .ft-instagram-slide:hover img {
+  transform: scale(1.03);
+}
+
+/* If you want to center the carousel or adjust its max-width */
+#ftetwxcja {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
 .zoom-btn:hover {
   background: var(--primary-dark);
   transform: scale(1.05);
