@@ -3,25 +3,81 @@
     "id": 1,
     "name": "Flash Sheet 001",
     "desc": "Flash sheet 001",
-    "image": "img/flash/flash-sheet-001.jpeg"
+    "image": "img/flash/flash-sheet-001.jpg"
   },
-    {
+        {
     "id": 2,
-    "name": "Flash Sheet 004",
-    "price": "50€",
-    "desc": "Flash sheet 004",
-    "image": "img/flash/flash-sheet-004.jpeg"
+    "name": "Pochita flash",
+    "desc": "Flash of different Pochita's",
+    "image": "img/flash/flash-sheet-002.jpg"
   },
-    {
+      {
     "id": 3,
     "name": "Chinese Zodiac Flash",
     "desc": "Flash sheet of chinese zodiac signs",
-    "image": "img/flash/chinese-ny.jpeg"
+    "image": "img/flash/flash-sheet-003.jpg"
+  },
+    {
+    "id": 4,
+    "name": "Flash Sheet 004",
+    "desc": "Flash sheet 004",
+    "image": "img/flash/flash-sheet-004.jpg"
   },
       {
-    "id": 4,
-    "name": "Pochita flash",
-    "desc": "Flash of different Pochita's",
-    "image": "img/flash/Pochita-Flash.png"
+    "id": 5,
+    "image": "img/flash/flash-sheet-005.jpg"
+  },
+      {
+    "id": 6,
+    "image": "img/flash/flash-sheet-006.jpg"
+  },
+      {
+    "id": 7,
+    "image": "img/flash/flash-sheet-007.jpg"
+  },
+      {
+    "id": 8,
+    "image": "img/flash/flash-sheet-008.jpg"
+  },
+      {
+    "id": 9,
+    "image": "img/flash/flash-sheet-009.jpg"
+  },
+      {
+    "id": 10,
+    "image": "img/flash/flash-sheet-010.jpg"
+  },
+      {
+    "id": 11,
+    "image": "img/flash/flash-sheet-011.jpg"
+  },
+      {
+    "id": 12,
+    "image": "img/flash/flash-sheet-012.jpg"
+  },
+      {
+    "id": 13,
+    "image": "img/flash/flash-sheet-013.jpg"
+  },
+      {
+    "id": 14,
+    "image": "img/flash/flash-sheet-014.jpg"
+  },
+      {
+    "id": 15,
+    "image": "img/flash/flash-sheet-015.jpg"
+  },
+      {
+    "id": 16,
+    "image": "img/flash/flash-sheet-016.jpg"
+  },
+      {
+    "id": 17,
+    "image": "img/flash/flash-sheet-017.jpg"
+  },
+      {
+    "id": 18,
+    "image": "img/flash/flash-sheet-018.jpg"
   }
+
 ]
