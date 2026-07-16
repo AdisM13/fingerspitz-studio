@@ -384,4 +384,15 @@ h3,
     margin: 0 -8px;
     width: calc(100% + 16px);
   }
+  /* ===== BANNER IMAGES ===== */
+  .banner-section img {
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+
+  .banner-section img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  }
 }
