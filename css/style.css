@@ -1,9 +1,9 @@
 :root {
-  --primary: #b25d3a;
-  --primary-dark: #8f4a2e;
-  --cream: #fcf8f0;
-  --warm-grey: #3a2c24;
-  --soft-border: #ddd0c0;
+  --primary: #812c2c;
+  --primary-dark: #662222;
+  --cream: #e7e3dd;
+  --warm-grey: #2a1f1a;
+  --soft-border: #d5cfc7;
 }
 
 * {
@@ -40,7 +40,7 @@ h3,
 
 /* ===== NAVBAR ===== */
 .navbar-custom {
-  background: rgba(255, 248, 240, 0.92);
+  background: rgba(231, 227, 221, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--soft-border);
   padding: 0.6rem 0;
@@ -57,7 +57,7 @@ h3,
 
 .navbar-custom .nav-link:hover,
 .navbar-custom .nav-link.active {
-  background: #e8d7c4;
+  background: #d5cdc2;
   color: var(--primary-dark);
 }
 
@@ -92,7 +92,7 @@ h3,
   background: var(--primary-dark);
   color: white;
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(178, 93, 58, 0.25);
+  box-shadow: 0 6px 20px rgba(129, 44, 44, 0.25);
 }
 
 .btn-outline-custom {
@@ -124,7 +124,7 @@ h3,
 
 .flash-grid .flash-item {
   position: relative;
-  background: #f0e8de;
+  background: #ddd6ce;
   overflow: hidden;
   cursor: pointer;
   aspect-ratio: 1 / 1;
@@ -229,7 +229,7 @@ h3,
 #fttw4njns .ft-instagram-slide {
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 2px 10px rgba(42, 31, 26, 0.08);
 }
 
 #fttw4njns .ft-instagram-slide img {
@@ -267,7 +267,7 @@ h3,
 
 /* ===== CONTENT CARDS ===== */
 .content-card {
-  background: white;
+  background: #f5f1eb;
   border-radius: 28px;
   padding: 2.5rem;
   border: 1px solid var(--soft-border);
@@ -276,14 +276,14 @@ h3,
 
 /* ===== FOOTER ===== */
 .footer-custom {
-  background: #2a1f19;
-  color: #e6dcd0;
+  background: #1f1713;
+  color: #d5ccc4;
   padding: 2rem 0;
   margin-top: auto;
 }
 
 .footer-custom a {
-  color: #d4c5b8;
+  color: #c5b9b0;
   text-decoration: none;
   transition: 0.2s;
   margin: 0 12px;
@@ -301,7 +301,7 @@ h3,
 }
 
 .accordion-custom .accordion-button {
-  background: white;
+  background: #f5f1eb;
   border-radius: 16px !important;
   padding: 1rem 1.5rem;
   font-family: 'Courier Prime', monospace;
@@ -312,7 +312,7 @@ h3,
 }
 
 .accordion-custom .accordion-button:not(.collapsed) {
-  background: #f5ede4;
+  background: #e8e0d6;
   color: var(--primary-dark);
   border-color: var(--primary);
 }
@@ -323,7 +323,7 @@ h3,
 }
 
 .accordion-custom .accordion-body {
-  background: white;
+  background: #f5f1eb;
   border-radius: 0 0 16px 16px;
   padding: 1.5rem;
   border: 1px solid var(--soft-border);
