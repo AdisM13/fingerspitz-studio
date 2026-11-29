@@ -1,0 +1,36 @@
+# This file is public. GitHub enforces write access; never put passwords or tokens here.
+backend:
+  name: github
+  repo: AdisM13/fingerspitz-studio
+  branch: main
+
+locale: nl
+site_url: https://fingerspitzstudio.netlify.app
+display_url: https://fingerspitzstudio.netlify.app
+logo:
+  src: /img/logo.png
+  show_in_header: true
+media_folder: img/flash
+public_folder: img/flash
+
+collections:
+  - name: flash
+    label: Flashcollectie
+    files:
+      - name: collection
+        label: Flashontwerpen
+        file: flash.json
+        format: json
+        fields:
+          - name: designs
+            label: Ontwerpen
+            label_singular: ontwerp
+            widget: list
+            required: false
+            collapsed: false
+            fields:
+              - { name: image, label: Afbeelding, widget: image, choose_url: false }
+              - { name: name, label: Naam, widget: string, required: false }
+              - { name: id, label: ID, widget: number, required: false, value_type: int }
+              - { name: price, label: Prijs, widget: string, required: false }
+              - { name: desc, label: Beschrijving, widget: text, required: false }

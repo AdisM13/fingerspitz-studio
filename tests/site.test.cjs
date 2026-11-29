@@ -6,7 +6,8 @@ const vm = require('node:vm');
 
 const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
-const snapshot = JSON.parse(read('flash.json'));
+const flashData = JSON.parse(read('flash.json'));
+const snapshot = Array.isArray(flashData) ? flashData : flashData.designs;
 
 class Element {
   constructor() {
@@ -140,7 +141,7 @@ test('hosted site uses current collection rather than the local snapshot', async
   const env = setup('https:', async (url, options) => {
     assert.equal(url, 'flash.json');
     assert.equal(options.cache, 'no-store');
-    return { ok: true, json: async () => fresh };
+    return { ok: true, json: async () => ({ designs: fresh }) };
   });
   vm.runInContext(read('js/home.js'), env.context);
   await new Promise(resolve => setImmediate(resolve));
@@ -149,6 +150,13 @@ test('hosted site uses current collection rather than the local snapshot', async
   assert.equal(env.image.src, fresh[0].image);
   assert.equal(env.controls.hidden, true);
   assert.equal(env.note.hidden, true);
+});
+
+test('flash loader accepts the former format and the CMS format', async () => {
+  const old = setup('https:', async () => ({ ok: true, json: async () => snapshot }));
+  const current = setup('https:', async () => ({ ok: true, json: async () => ({ designs: snapshot }) }));
+  assert.deepEqual(JSON.parse(JSON.stringify(await old.window.FingerspitzFlash.load())), snapshot);
+  assert.deepEqual(JSON.parse(JSON.stringify(await current.window.FingerspitzFlash.load())), snapshot);
 });
 
 test('older flash page opens and closes a design using local data', async () => {

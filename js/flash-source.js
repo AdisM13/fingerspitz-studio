@@ -8,7 +8,9 @@ window.FingerspitzFlash = {
     const response = await fetch('flash.json', { cache: 'no-store' });
     if (!response.ok) throw new Error('Flash collection unavailable');
     const data = await response.json();
-    if (!Array.isArray(data)) throw new Error('Invalid flash collection');
-    return data;
+    // Read both the previous array and the editable collection format.
+    const designs = Array.isArray(data) ? data : data && data.designs;
+    if (!Array.isArray(designs)) throw new Error('Invalid flash collection');
+    return designs;
   }
 };
