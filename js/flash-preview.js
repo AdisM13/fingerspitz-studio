@@ -2,7 +2,8 @@
 window.fingerspitzFlashPreview = [
   {
     "id": 19,
-    "image": "img/flash/small-flash-001.jpg"
+    "image": "img/flash/small-flash-001.jpg",
+    "name": ""
   },
   {
     "id": 20,
