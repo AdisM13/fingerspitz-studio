@@ -1,0 +1,48 @@
+@media (prefers-reduced-motion: no-preference) {
+  .hero-top,
+  .hero h1,
+  .hero-desc,
+  .hero-actions,
+  .hero-bottom {
+    animation: hero-arrive 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .hero h1 {
+    animation-delay: 0.12s;
+  }
+  .hero-desc {
+    animation-delay: 0.22s;
+  }
+  .hero-actions {
+    animation-delay: 0.32s;
+  }
+  .hero-bottom {
+    animation-delay: 0.4s;
+  }
+  .hero .photo-frame {
+    animation: hero-photo-arrive 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .hero-left:focus-within > *,
+  .hero-right:focus-within .photo-frame {
+    animation: none;
+  }
+  @keyframes hero-arrive {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes hero-photo-arrive {
+    from {
+      opacity: 0;
+      clip-path: inset(8% 0 0 0);
+    }
+    to {
+      opacity: 1;
+      clip-path: inset(0);
+    }
+  }
+}
