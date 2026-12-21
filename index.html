@@ -541,10 +541,92 @@
         background: var(--mint);
         color: var(--ink);
         border-color: var(--mint);
-        margin-top: 18px;
       }
       .booking .btn:hover {
         background: #fff;
+      }
+      .booking-intro p a {
+        text-underline-offset: 3px;
+      }
+      .booking-options {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 168px), 1fr));
+        gap: 12px;
+        max-width: 470px;
+        margin-top: 24px;
+      }
+      .booking .booking-option {
+        justify-content: space-between;
+        gap: 10px;
+        border-radius: 12px;
+        padding: 14px 16px;
+        text-align: left;
+      }
+      .booking .booking-option.custom {
+        background: #f0c9b8;
+        border-color: #f0c9b8;
+      }
+      .booking .booking-option:hover {
+        background: #fff;
+        border-color: #fff;
+      }
+      .booking-option strong {
+        display: block;
+        font: 400 20px/1.1 var(--serif);
+      }
+      .booking-guide {
+        scroll-margin-top: 100px;
+        margin-top: clamp(36px, 6vw, 78px);
+        padding: clamp(20px, 4vw, 48px);
+        background: #e7e3dd;
+        color: var(--ink);
+        border-radius: 16px;
+      }
+      .booking-guide h3 {
+        margin: 0;
+        color: #792b28;
+        font: 400 clamp(32px, 4vw, 54px)/1 var(--serif);
+      }
+      .booking-guide .guide-intro {
+        margin: 12px 0 24px;
+      }
+      .booking-guide details {
+        border-top: 1px solid var(--line);
+      }
+      .booking-guide details:last-child {
+        border-bottom: 1px solid var(--line);
+      }
+      .booking-guide summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        min-height: 48px;
+        padding: 12px 4px;
+        cursor: pointer;
+        list-style: none;
+        font: 400 clamp(19px, 2.4vw, 25px)/1.2 var(--serif);
+      }
+      .booking-guide summary::-webkit-details-marker {
+        display: none;
+      }
+      .guide-copy {
+        max-width: 70ch;
+        padding: 0 4px 16px;
+        line-height: 1.65;
+      }
+      .guide-copy p,
+      .guide-copy ul {
+        margin: 0 0 10px;
+      }
+      .guide-copy ul {
+        padding-left: 1.3em;
+      }
+      .guide-copy li + li {
+        margin-top: 4px;
+      }
+      .guide-copy > :last-child {
+        margin-bottom: 0;
       }
       .steps {
         border-top: 1px solid #787e6f;
@@ -572,19 +654,6 @@
       }
       .step a {
         text-underline-offset: 3px;
-      }
-      .deposit {
-        display: flex;
-        gap: 35px;
-        margin-top: 26px;
-      }
-      .deposit strong {
-        display: block;
-        font: 400 29px var(--serif);
-        color: var(--mint);
-      }
-      .deposit span {
-        font-size: 11px;
       }
       .care {
         background: var(--mint);
@@ -853,8 +922,7 @@
         background: #e7e3dd;
         border-color: #e7e3dd;
       }
-      .step-num,
-      .deposit strong {
+      .step-num {
         color: #f0c9b8;
       }
       .care {
@@ -1600,20 +1668,26 @@
             <span class="label">03 / Booking</span>
             <h2 class="title">Booking<br /><em>info.</em></h2>
             <p>
-              I'm happy you're interested in my tattoo work ♡✦ If you want a
-              tattoo, be it a flash piece or a custom design, please start by
-              filling out my booking form.
+              Have an idea, fallen in love with a flash design, or have a
+              question? My
+              <a href="https://www.instagram.com/fingerspitzstudio/"
+                target="_blank" rel="noopener noreferrer">DMs are always open</a>,
+              and you can find my booking forms below. I can’t wait to create
+              with you! ✦
             </p>
-            <a
-              class="btn"
-              href="https://form.jotform.com/252884802372058"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Open the booking form <span>↗</span></a
-            >
-            <div class="deposit">
-              <div><strong>€50</strong><span>flash deposit</span></div>
-              <div><strong>€100</strong><span>custom deposit</span></div>
+            <div class="booking-options">
+              <a class="btn booking-option"
+                href="https://docs.google.com/forms/d/e/1FAIpQLScdWX5J2EPxuKYh4_fPdD3uZpwGvUsw5fyXb5NsdJVyowLS3Q/viewform"
+                target="_blank" rel="noopener noreferrer">
+                <span><strong>Book flash tattoo</strong></span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="btn booking-option custom"
+                href="https://docs.google.com/forms/d/e/1FAIpQLScahLRhU116ECqNNR9cRZXCqE6iVBwPtIbtF4hI9TzHSjPm-A/viewform"
+                target="_blank" rel="noopener noreferrer">
+                <span><strong>Book custom tattoo</strong></span>
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
           <div class="steps">
@@ -1633,8 +1707,8 @@
               <div>
                 <h3>Fill in the form</h3>
                 <p>
-                  Start by filling out the booking form. It's the first step in
-                  our journey!
+                  Fill in the form for a flash or custom tattoo. It's the first
+                  step in our journey!
                 </p>
               </div>
             </div>
@@ -1654,6 +1728,84 @@
               </div>
             </div>
           </div>
+        </div>
+        <div class="wrap booking-guide" id="appointment-guide">
+          <h3>Before we meet.</h3>
+          <p class="guide-intro">
+            A little guide to your appointment ♡ I’m so excited to create
+            something with you! Here are a few things to know before visiting
+            the studio.
+          </p>
+          <details>
+            <summary>
+              Getting ready for your appointment
+            </summary>
+            <div class="guide-copy">
+              <p>
+                Please eat a good meal, get some rest and wear something
+                comfortable that gives me easy access to the area being tattooed.
+              </p>
+              <p><strong>Let’s get your skin ready ✦</strong></p>
+              <p>
+                Please avoid sunburn and keep the area moisturised in the days
+                leading up to your appointment. If your skin is dry, gentle
+                exfoliation a day or two beforehand can help, but please leave
+                irritated or damaged skin alone.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>
+              Bringing a little moral support? ♡
+            </summary>
+            <div class="guide-copy">
+              <p>
+                You’re welcome to bring one person along. Just let me know
+                beforehand! If you need to bring two people for personal
+                reasons, that’s okay too. Please tell me in advance so we can
+                make sure everyone has a comfortable experience in our shared
+                studio.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>
+              When to get in touch
+            </summary>
+            <div class="guide-copy">
+              <p>Please contact me before your appointment if:</p>
+              <ul>
+                <li>You’re pregnant or have recently given birth</li>
+                <li>You’re taking antibiotics or cortisone</li>
+                <li>You’ve recently had a vaccination</li>
+                <li>You have sunburn, eczema or another skin condition in the area</li>
+                <li>You’re planning a beach holiday soon after your appointment</li>
+              </ul>
+              <p>
+                We can discuss whether it’s best to reschedule. If you have medical
+                questions, please check with your healthcare professional too. ♡
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>
+              Rescheduling &amp; cancellations
+            </summary>
+            <div class="guide-copy">
+              <p><strong>Plans change, and that’s okay ♡</strong></p>
+              <p>
+                If you need to reschedule or cancel, please let me know as soon as
+                possible. I’ll help you find another available date, but an
+                earlier appointment may not always be possible.
+              </p>
+              <p>
+                <strong>
+                  If you don’t show up, or cancel after your appointment was due
+                  to begin, your deposit will be forfeited.
+                </strong>
+              </p>
+            </div>
+          </details>
         </div>
       </section>
       <section id="aftercare" class="section care">
@@ -1770,9 +1922,10 @@
             <details>
               <summary>Any pre-tattoo or aftercare tips?</summary>
               <p>
-                Please, please read through my
-                <a href="#aftercare">information page</a> for proper preparation
-                and aftercare before your appointment. They're available in both
+                Read the <a href="#appointment-guide">appointment guide</a>
+                before your visit and keep the
+                <a href="#aftercare">preparation and aftercare guides</a> handy.
+                They're available in both
                 English and Dutch to make sure everything is clear. After your
                 appointment, the files will be sent to you by mail. Thank you so
                 much for your interest. I can't wait to create something special
@@ -1861,7 +2014,7 @@
         <span>One-of-a-kind · each sold once</span
         ><a
           class="btn"
-          href="https://form.jotform.com/252884802372058"
+          href="https://docs.google.com/forms/d/e/1FAIpQLScdWX5J2EPxuKYh4_fPdD3uZpwGvUsw5fyXb5NsdJVyowLS3Q/viewform"
           target="_blank"
           rel="noopener noreferrer"
           >Book this design ↗</a
