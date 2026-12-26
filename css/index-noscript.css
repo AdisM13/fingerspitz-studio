@@ -1,0 +1,14 @@
+        @media (max-width: 760px) {
+          .menu-toggle {
+            display: none;
+          }
+          .header-inner {
+            flex-wrap: wrap;
+          }
+          .nav {
+            display: flex;
+            position: static;
+            width: 100%;
+            padding: 0 0 16px;
+          }
+        }
